@@ -1,6 +1,7 @@
 use rumqttc::{AsyncClient, Event, MqttOptions, Packet, QoS};
 use tracing::debug;
 
+#[allow(dead_code)]
 pub struct MqttMessage {
     pub topic: String,
     pub payload: String,
